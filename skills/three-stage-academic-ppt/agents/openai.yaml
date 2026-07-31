@@ -1,0 +1,4 @@
+interface:
+  display_name: "三阶段学术 PPT"
+  short_description: "从视觉方案预览到图片版与可编辑版输出的三阶段学术PPT流程"
+  default_prompt: "Use $three-stage-academic-ppt 按照我的三阶段流程，根据资料和参考图片生成学术 PPT。"
